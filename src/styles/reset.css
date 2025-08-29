@@ -1,0 +1,49 @@
+/* Сбрасываем базовые отступы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    color: white;
+}
+
+/* Базовые стили текста */
+body {
+    line-height: 1.5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: #333333;
+    color: #000;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Заголовки и параграфы */
+h1, h2, h3, h4, h5, h6, p {
+    font-weight: normal;
+}
+
+/* Убираем маркеры списков */
+ul, ol {
+    list-style: none;
+}
+
+/* Ссылки */
+a {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+/* Картинки не выходят за контейнер */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+}
